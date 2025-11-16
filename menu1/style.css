@@ -1,0 +1,38 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #000;
+  background-image: radial-gradient(
+      circle at 30% 30%,
+      rgba(255, 0, 120, 0.25),
+      transparent 60%
+    ),
+    radial-gradient(circle at 70% 70%, rgba(0, 180, 255, 0.25), transparent 60%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background-color: #363636;
+  padding: 0px 60px;
+  border-radius: 60px;
+}
+.container button {
+  cursor: pointer;
+  background-color: transparent;
+  padding: 4px;
+  border: none;
+  position: relative;
+}
+.container button svg {
+  width: 50px;
+  height: 50px;
+}
